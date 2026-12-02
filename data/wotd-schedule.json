@@ -1018,16 +1018,16 @@
   {
     "word": "verify",
     "date": "2026-12-01",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-02T01:22:05.279871+00:00",
     "difficulty": null,
     "category": null
   },
   {
     "word": "juxtapose",
     "date": "2026-12-02",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-02T01:22:05.279871+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1250,6 +1250,22 @@
   {
     "word": "prolific",
     "date": "2026-12-30",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "perception",
+    "date": "2026-12-31",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "evaluate",
+    "date": "2027-01-01",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
