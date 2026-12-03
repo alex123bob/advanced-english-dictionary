@@ -1034,8 +1034,8 @@
   {
     "word": "audacious",
     "date": "2026-12-03",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-03T06:21:59.689125+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1266,6 +1266,14 @@
   {
     "word": "evaluate",
     "date": "2027-01-01",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "vulnerable",
+    "date": "2027-01-02",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
