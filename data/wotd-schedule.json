@@ -1042,8 +1042,8 @@
   {
     "word": "attribute",
     "date": "2026-12-04",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-04T14:23:08.749140+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1274,6 +1274,14 @@
   {
     "word": "vulnerable",
     "date": "2027-01-02",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "nonchalant",
+    "date": "2027-01-03",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
