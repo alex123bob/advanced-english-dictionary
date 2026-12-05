@@ -1050,8 +1050,8 @@
   {
     "word": "rigorous",
     "date": "2026-12-05",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-05T15:15:45.428944+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1282,6 +1282,14 @@
   {
     "word": "nonchalant",
     "date": "2027-01-03",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "hierarchy",
+    "date": "2027-01-04",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
