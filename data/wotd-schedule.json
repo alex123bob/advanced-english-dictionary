@@ -1058,8 +1058,8 @@
   {
     "word": "imminent",
     "date": "2026-12-06",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-06T15:18:25.075224+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1290,6 +1290,14 @@
   {
     "word": "hierarchy",
     "date": "2027-01-04",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "superficial",
+    "date": "2027-01-05",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
