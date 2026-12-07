@@ -1066,8 +1066,8 @@
   {
     "word": "disparate",
     "date": "2026-12-07",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-07T18:35:14.410625+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1298,6 +1298,14 @@
   {
     "word": "superficial",
     "date": "2027-01-05",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "meticulous",
+    "date": "2027-01-06",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
