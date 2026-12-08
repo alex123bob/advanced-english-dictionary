@@ -1074,8 +1074,8 @@
   {
     "word": "terminate",
     "date": "2026-12-08",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-08T17:44:15.291547+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1306,6 +1306,14 @@
   {
     "word": "meticulous",
     "date": "2027-01-06",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "turbulent",
+    "date": "2027-01-07",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
