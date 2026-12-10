@@ -1090,8 +1090,8 @@
   {
     "word": "mediate",
     "date": "2026-12-10",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-10T21:59:54.221948+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1322,6 +1322,14 @@
   {
     "word": "reciprocal",
     "date": "2027-01-08",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "inadvertent",
+    "date": "2027-01-09",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
