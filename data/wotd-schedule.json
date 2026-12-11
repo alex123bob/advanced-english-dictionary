@@ -1098,8 +1098,8 @@
   {
     "word": "feasible",
     "date": "2026-12-11",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-11T22:56:07.547651+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1330,6 +1330,14 @@
   {
     "word": "inadvertent",
     "date": "2027-01-09",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "empirical",
+    "date": "2027-01-10",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
