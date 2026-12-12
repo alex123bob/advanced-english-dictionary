@@ -1106,8 +1106,8 @@
   {
     "word": "nuance",
     "date": "2026-12-12",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-12T21:39:12.645028+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1338,6 +1338,14 @@
   {
     "word": "empirical",
     "date": "2027-01-10",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "correlate",
+    "date": "2027-01-11",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
