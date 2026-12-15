@@ -1122,16 +1122,16 @@
   {
     "word": "debacle",
     "date": "2026-12-14",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-15T00:42:41.915908+00:00",
     "difficulty": null,
     "category": null
   },
   {
     "word": "skeptical",
     "date": "2026-12-15",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-15T00:42:41.915908+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1354,6 +1354,22 @@
   {
     "word": "serendipity",
     "date": "2027-01-12",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "explicit",
+    "date": "2027-01-13",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "arbitrary",
+    "date": "2027-01-14",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
