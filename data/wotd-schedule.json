@@ -1146,8 +1146,8 @@
   {
     "word": "spontaneous",
     "date": "2026-12-17",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-17T12:27:48.491556+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1378,6 +1378,14 @@
   {
     "word": "insight",
     "date": "2027-01-15",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "chronological",
+    "date": "2027-01-16",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
