@@ -1170,8 +1170,8 @@
   {
     "word": "cumulative",
     "date": "2026-12-20",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-20T11:42:13.522250+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1402,6 +1402,14 @@
   {
     "word": "invoke",
     "date": "2027-01-18",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "articulation",
+    "date": "2027-01-19",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
