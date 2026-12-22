@@ -1186,8 +1186,8 @@
   {
     "word": "contemplate",
     "date": "2026-12-22",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-22T13:33:52.994192+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1418,6 +1418,14 @@
   {
     "word": "narrative",
     "date": "2027-01-20",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "predispose",
+    "date": "2027-01-21",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
