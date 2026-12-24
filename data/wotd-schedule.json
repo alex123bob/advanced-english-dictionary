@@ -1202,8 +1202,8 @@
   {
     "word": "isolate",
     "date": "2026-12-24",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-24T13:19:40.005959+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1434,6 +1434,14 @@
   {
     "word": "compelling",
     "date": "2027-01-22",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "alleviate",
+    "date": "2027-01-23",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
