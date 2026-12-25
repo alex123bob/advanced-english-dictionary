@@ -1210,8 +1210,8 @@
   {
     "word": "tentative",
     "date": "2026-12-25",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-25T13:08:36.743284+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1442,6 +1442,14 @@
   {
     "word": "alleviate",
     "date": "2027-01-23",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "vigilant",
+    "date": "2027-01-24",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
