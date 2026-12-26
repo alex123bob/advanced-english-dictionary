@@ -1218,8 +1218,8 @@
   {
     "word": "framework",
     "date": "2026-12-26",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-26T12:30:57.844647+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1450,6 +1450,14 @@
   {
     "word": "vigilant",
     "date": "2027-01-24",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "lenient",
+    "date": "2027-01-25",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
