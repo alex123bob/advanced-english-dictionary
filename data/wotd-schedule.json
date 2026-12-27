@@ -1226,8 +1226,8 @@
   {
     "word": "dynamic",
     "date": "2026-12-27",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-27T12:44:06.214457+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1458,6 +1458,14 @@
   {
     "word": "lenient",
     "date": "2027-01-25",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "fallacy",
+    "date": "2027-01-26",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
