@@ -1234,8 +1234,8 @@
   {
     "word": "insightful",
     "date": "2026-12-28",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-28T15:41:36.213007+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1466,6 +1466,14 @@
   {
     "word": "fallacy",
     "date": "2027-01-26",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "ambiguous",
+    "date": "2027-01-27",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
