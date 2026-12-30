@@ -1250,8 +1250,8 @@
   {
     "word": "prolific",
     "date": "2026-12-30",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-30T13:44:05.604269+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1482,6 +1482,14 @@
   {
     "word": "facilitate",
     "date": "2027-01-28",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "facade",
+    "date": "2027-01-29",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
