@@ -1258,8 +1258,8 @@
   {
     "word": "perception",
     "date": "2026-12-31",
-    "status": "pending",
-    "published_at": null,
+    "status": "published",
+    "published_at": "2026-12-31T13:57:01.966537+00:00",
     "difficulty": null,
     "category": null
   },
@@ -1490,6 +1490,14 @@
   {
     "word": "facade",
     "date": "2027-01-29",
+    "status": "pending",
+    "published_at": null,
+    "difficulty": null,
+    "category": null
+  },
+  {
+    "word": "incessant",
+    "date": "2027-01-30",
     "status": "pending",
     "published_at": null,
     "difficulty": null,
